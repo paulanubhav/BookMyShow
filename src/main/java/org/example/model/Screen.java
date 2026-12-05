@@ -31,4 +31,6 @@ public class Screen {
     public void setSeats(List<Seat> seats) {
         this.seats = seats;
     }
+
+    // Adding feature 1 changes
 }
