@@ -38,4 +38,6 @@ public class ShowSeatType {
     public void setShowSeatPrice(double showSeatPrice) {
         this.showSeatPrice = showSeatPrice;
     }
+
+    // Adding feature 1
 }
